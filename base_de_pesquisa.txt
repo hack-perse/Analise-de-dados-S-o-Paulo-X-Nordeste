@@ -1,0 +1,12 @@
+ESTADOS ANÁLISADOS: PIAUÍ (matemática), CEARÁ (fundamental, PERNAMBUCO (médio);
+
+SIGLAS : 
+	* SIOPE : Sistema de Informação sobre Orçamento em gastos Públicos em Educação;   #todo ano tem que alimentar a base se não os estados ficam inadimplentes e não podem receber fundos  da União.
+	* IDEB : Índice de Desenvolvimento da Educação Básica;
+	* PNAD : Pesquisa Nacional por Amostra de Domicílios;   #pesquisava características gerais da população, como educação, trabalho, rendimento e habitação.
+		
+O QUE VAMOS PROCURAR COM ESTAS BASES: 
+	* comparar a eficiência dos alunos, e seus investimento por aluno;
+	*comparar a média de desempenho por escola;
+	* mapear o índice de alunos retidos por raça/cor, gênero e localização;
+	 * mapear o gasto por estado;
